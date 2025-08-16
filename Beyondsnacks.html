@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>beyond snacks</title>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .Header {
+            position: fixed;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5%;
+            z-index: 100;
+            background-color: #fff;
+            width: 100%;
+
+        }
+
+        .logo {
+            margin-left: 90px;
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            color: green;
+
+        }
+
+        .Header:hover {
+            background-color: yellow;
+            transition: 0.4s ease-in;
+            transition: 0.5s ease-out;
+        }
+
+        .navbar a {
+            font-size: 10px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-right: 30px;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+            color: yellowgreen;
+            font-weight: 780;
+            transition: 0.3s ease;
+            cursor: pointer;
+
+        }
+
+        .img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .main {
+            padding-top: 45px;
+            /* adjust to header height */
+            position: relative;
+        }
+
+        .h2 {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 1000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: green;
+            margin-top: 50px;
+        }
+
+        .h2:hover {
+            text-decoration: underline;
+            transition: 0.5s ease;
+            color: #1d4900;
+        }
+
+        .amz {
+            position: absolute;
+            margin: 20px auto;
+            top: 605px;
+            width: 120px;
+            left: 350px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .amz:hover {
+            transform: scale(1.1);
+        }
+
+        .bli {
+            position: absolute;
+            top: 600px;
+            left: 210px;
+            margin: 20px auto;
+            width: 120px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .bli:hover {
+            transform: scale(1.1);
+        }
+
+        .fli {
+            position: absolute;
+            top: 596px;
+            left: 500px;
+            margin: 20px auto;
+            width: 120px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .fli:hover {
+            transform: scale(1.1);
+        }
+
+        .big {
+            position: absolute;
+            top: 610px;
+            left: 640px;
+            margin: 20px auto;
+            width: 100px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .big:hover {
+            transform: scale(1.1);
+        }
+
+        .jio {
+            position: absolute;
+            top: 605px;
+            left: 750px;
+            margin: 20px auto;
+            width: 100px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .jio:hover {
+            transform: scale(1.1);
+        }
+
+        .h1 {
+
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 1000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: green;
+            margin-top: 150px;
+        }
+
+        .h1:hover {
+            text-decoration: underline;
+            transition: 0.3s ease;
+            color: #1d4900;
+        }
+
+        .test {
+            width: 100%;
+            height: auto;
+            display: block;
+            position: absolute;
+            top: 850px;
+        }
+
+        .be {
+            position: absolute;
+            width: 40px;
+            left: 50px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .foot {
+            background-color: rgb(49, 47, 47);
+            margin-top: 800px;
+            width: auto;
+            height: 85px;
+            position: relative;
+            color: #fff;
+        }
+
+        h4 {
+            color: #fff;
+            font-size: 25px;
+            font-weight: 1;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        #bx {
+            position: absolute;
+            top: 47px;
+            left: 55px;
+        }
+
+        h5 {
+            position: absolute;
+            top: 47px;
+            left: 20px;
+            font-size: 15px;
+        }
+
+        h6 {
+            position: absolute;
+            top: 46px;
+            left: 72px;
+            font-size: 15px;
+        }
+
+        .X {
+            position: absolute;
+            top: 1.3px;
+            left: 510px;
+            margin: 20px auto;
+            width: 25px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            background-attachment: fixed;
+        }
+
+        .ins {
+            position: absolute;
+            top: 1px;
+            left: 470px;
+            margin: 20px auto;
+            width: 25px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            background-attachment: fixed;
+        }
+
+        .fac {
+            position: absolute;
+            top: 1px;
+            left: 430px;
+            margin: 20px auto;
+            width: 25px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            background-attachment: fixed;
+        }
+        .wha {
+            position: absolute;
+            top: 1px;
+            left: 550px;
+            margin: 20px auto;
+            width: 25px;
+            /* adjust size */
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            background-attachment: fixed;
+        }
+        .con{
+            font-size: 10px;
+            position: absolute;
+            top:15px;   
+            left: 800px;
+        }
+        .X:hover{
+             transform: scale(1.1);
+        }
+        .wha:hover{
+            transform: scale(1.1);
+        }
+        .fac:hover{
+            transform: scale(1.1);
+        }
+        .ins:hover{
+            transform: scale(1.1);
+        }
+        .p{
+            position: absolute;
+            top: 60px;
+            left: 380px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="Header">
+        <img src="Logo_New-01_99460463-b618-4380-9d47-8284bf40cde6.png" alt="" class="be">
+        <a href="#" class="logo">Beyond Snacks!</a>
+        <nav class="navbar">
+            <a href="#">HOME</a>
+            <a href="#">FLAVOURS</a>
+            <a href="#">OUR STORY</a>
+            <a href="#">CONTACT</a>
+            <a href="#">TRACK YOUR ORDER</a>
+            <a href="#">REWARDS</a>
+        </nav>
+    </header>
+    <main class="main">
+        <img src="Social_Banner_5.webp" alt="" class="img">
+        <h2 class="h2">ORDER NOW ON</h2>
+        <img src="Amazonlogo.png" alt="" class="amz">
+        <img src="Blinkitlogo.png" alt="" class="bli">
+        <img src="Flipkartlogo.png" alt="" class="fli">
+        <img src="Big_Basket.png" alt="" class="big">
+        <img src="Jio_Mart.png" alt="" class="jio">
+        <h1 class="h1">KERELA BANANA CHIPS</h1>
+        <img src="Testimonials_1920X1080_2.webp" alt="" class="test">
+
+
+    </main>
+    <footer class="foot">
+        <h4>Beyond Snack</h4>
+        <h5>2025 </h5>
+        <i class='bx  bx-copyright' id="bx"></i>
+        <h6>Beyond Snack</h6>
+        <!-- <div class="box">
+            <p>The snack that keeps you going. Beyond Snack brings to you authentic banana chips in a variety of
+                flavours. Prepared using superior quality raw materials while maintaining top-notch standards of
+                hygiene, these are the best ever banana chips you will taste!</p>
+        </div> -->
+        <img src="wa-green-icon.webp" alt="" class="wha">
+        <img src="twitter-new-logo-app-icon-logo-social-media-platform-logo-icon-new-twitter-logo-twitter-new-logo-app-icon-logo-social-305511748.webp"
+            alt="" class="X">
+        <img src="6a398e2bffd61024b7fa8c6eaf6a4e62.png" class="ins" alt="">
+        <img src="unnamed.png" class="fac" alt="">
+        <p class="con">The snack that keeps you going. Beyond Snack brings to you authentic banana chips in a variety of
+            flavours. Prepared using superior quality raw materials while maintaining top-notch standards of hygiene,
+            these are the best ever banana chips you will taste!</p>
+        <p class="p">@Contact number: +918375278819</p>
+    </footer>
+
+</body>
+
+</html>
